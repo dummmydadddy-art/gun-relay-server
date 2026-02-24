@@ -1,17 +1,15 @@
 {
   "name": "gun-relay-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "GunDB relay server for Chat-D decentralized messaging",
+  "main": "server.js",
   "scripts": {
-  "start": "node server.js"
-},
-"engines": {
-  "node": "18.x"
-},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "type": "commonjs",
   "dependencies": {
     "gun": "^0.2020.1241"

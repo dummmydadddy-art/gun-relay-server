@@ -1,2 +1,4 @@
 ﻿node_modules/
+radata/
+*.log
 .env
